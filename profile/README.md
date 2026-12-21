@@ -6,7 +6,7 @@ We follow an **Open Primitives, Independent Studio** model: our edge security mi
 
 ---
 
-## Published Zero-Dependency MIT Packages (6)
+## Published Zero-Dependency MIT Packages (7)
 
 1. **[`llm-seed-firewall`](https://github.com/aibitcointutor/llm-seed-firewall)** — `<0.1 ms` browser & edge firewall intercepting accidental 12/24-word BIP-39 recovery seeds (SHA-256 checksum verified), `xprv`/`zpub`/WIF/`nsec1` keys, NWC spending secrets, and COPPA/FERPA PII *before* AI prompts leave the client—plus Bitcoin vanity clipboard address-poisoning detection.
 2. **[`workers-zero-wasm-og`](https://github.com/aibitcointutor/workers-zero-wasm-og)** — Zero-WASM, zero-font-file `1200×630` True-PNG Open Graph card engine (`~28 KB` pure TypeScript, `<12 ms` cold render via SDF geometry + vector glyphs + `CompressionStream('deflate')`).
